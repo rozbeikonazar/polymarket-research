@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="298" viewBox="0 0 920 298" role="img"><title>Wallet performance across consecutive windows</title><g font-family="Arial, sans-serif">
+<rect x="0.00" y="0" width="920.00" height="298" fill="#f8fafc"/>
+<text x="32" y="42" text-anchor="start" font-size="26" fill="#142f4b" font-weight="700">Wallet performance across consecutive windows</text>
+<text x="32" y="72" text-anchor="start" font-size="17" fill="#48617a" font-weight="400">Share of each first-window top decile with positive P&amp;L in the following 30 days</text>
+<text x="32" y="138" text-anchor="start" font-size="17" fill="#142f4b" font-weight="700">Ranked by P&amp;L</text>
+<rect x="250.00" y="110" width="610.00" height="42" fill="#dae4ed"/>
+<rect x="250.00" y="110" width="341.60" height="42" fill="#345e97"/>
+<text x="603.5999999999999" y="138" text-anchor="start" font-size="19" fill="#142f4b" font-weight="700">56%</text>
+<text x="32" y="203" text-anchor="start" font-size="17" fill="#142f4b" font-weight="700">Ranked by daily Sharpe</text>
+<rect x="250.00" y="175" width="610.00" height="42" fill="#dae4ed"/>
+<rect x="250.00" y="175" width="475.80" height="42" fill="#08776e"/>
+<text x="737.8" y="203" text-anchor="start" font-size="19" fill="#142f4b" font-weight="700">78%</text>
+<text x="250.0" y="247" text-anchor="middle" font-size="15" fill="#48617a" font-weight="400">0%</text>
+<text x="402.5" y="247" text-anchor="middle" font-size="15" fill="#48617a" font-weight="400">25%</text>
+<text x="555.0" y="247" text-anchor="middle" font-size="15" fill="#48617a" font-weight="400">50%</text>
+<text x="707.5" y="247" text-anchor="middle" font-size="15" fill="#48617a" font-weight="400">75%</text>
+<text x="860.0" y="247" text-anchor="middle" font-size="15" fill="#48617a" font-weight="400">100%</text>
+<text x="32" y="278" text-anchor="start" font-size="15" fill="#48617a" font-weight="400">Historical split   /   Ranking window of 30 days   /   Eligible populations can differ</text>
+</g></svg>
