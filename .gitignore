@@ -6,3 +6,23 @@ __pycache__/
 build/
 dist/
 .DS_Store
+
+# Local credentials and sessions
+.env
+.env.*
+*.pem
+*.key
+*.session*
+secrets/
+
+# Local research data and runtime files
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.log
+data/
+backups/
+logs/

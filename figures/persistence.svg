@@ -2,11 +2,11 @@
 <rect x="0.00" y="0" width="920.00" height="298" fill="#f8fafc"/>
 <text x="32" y="42" text-anchor="start" font-size="26" fill="#142f4b" font-weight="700">Wallet performance across consecutive windows</text>
 <text x="32" y="72" text-anchor="start" font-size="17" fill="#48617a" font-weight="400">Share of each first-window top decile with positive P&amp;L in the following 30 days</text>
-<text x="32" y="138" text-anchor="start" font-size="17" fill="#142f4b" font-weight="700">Ranked by P&amp;L</text>
+<text x="32" y="138" text-anchor="start" font-size="17" fill="#142f4b" font-weight="700">Total P&amp;L</text>
 <rect x="250.00" y="110" width="610.00" height="42" fill="#dae4ed"/>
 <rect x="250.00" y="110" width="341.60" height="42" fill="#345e97"/>
 <text x="603.5999999999999" y="138" text-anchor="start" font-size="19" fill="#142f4b" font-weight="700">56%</text>
-<text x="32" y="203" text-anchor="start" font-size="17" fill="#142f4b" font-weight="700">Ranked by daily Sharpe</text>
+<text x="32" y="203" text-anchor="start" font-size="17" fill="#142f4b" font-weight="700">Risk-adjusted P&amp;L</text>
 <rect x="250.00" y="175" width="610.00" height="42" fill="#dae4ed"/>
 <rect x="250.00" y="175" width="475.80" height="42" fill="#08776e"/>
 <text x="737.8" y="203" text-anchor="start" font-size="19" fill="#142f4b" font-weight="700">78%</text>
